@@ -1,5 +1,6 @@
 def contains(l1,l2):
   """
+  list, list --> Boolean
   >>> contains([],[1,2,3])
   True
   >>> contains([],[])
