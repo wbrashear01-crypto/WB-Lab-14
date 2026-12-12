@@ -1,5 +1,5 @@
 def contains(l1,l2):
-  """ ## add to this
+  """
 
   >>> contains([1,2,3,4],[32,3,5])
   False
@@ -8,4 +8,13 @@ def contains(l1,l2):
   >>> contains([1,1],[1,6,2]
   False
   """
+  yay=[]
+  for cookies in l2:
+    yay.append(cookies)
+  for cookies in l1:
+    if cookies in yay:
+      yay.remove(cookies)
+    else:
+      return False
+    return True
   
