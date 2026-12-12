@@ -1,6 +1,9 @@
 def contains(l1,l2):
   """
   list, list --> Boolean
+  This function takes in two lists, l1 and l2, and 
+  will return True if all of the elements of l1 are in l2, False otherwise.
+  
   >>> contains([],[1,2,3])
   True
   >>> contains([],[])
@@ -15,7 +18,7 @@ def contains(l1,l2):
   False
   >>> contains([1,2],[4,2,56,1])
   True
-  >>> contains([1,1],[1,6,2]
+  >>> contains([1,1],[1,6,2])
   False
   """
   yay=[]
@@ -26,5 +29,5 @@ def contains(l1,l2):
       yay.remove(cookies)
     else:
       return False
-    return True
+  return True
   
